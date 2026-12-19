@@ -1,6 +1,6 @@
 # FischMate Macro
 
-FischMate is an open-source, screen-based fishing automation project. It uses ordinary
+FischMate is a source-available, screen-based fishing automation project. It uses ordinary
 window capture and input APIs only; it does not inject into Roblox, inspect
 process memory, or attempt to hide itself.
 
